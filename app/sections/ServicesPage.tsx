@@ -8,20 +8,20 @@ import { Clock, ArrowRight } from 'lucide-react'
 const CATEGORIES = ['All', 'Hair', 'Skin', 'Nails', 'Bridal', 'Wellness']
 
 const SERVICES = [
-  { name: 'Signature Haircut', category: 'Hair', desc: 'Precision cut tailored to your face shape and personal style.', duration: '45 min', price: '1,500', gradient: 'from-amber-900/40 to-stone-900/60' },
-  { name: 'Balayage Color', category: 'Hair', desc: 'Hand-painted highlights for a natural, sun-kissed finish.', duration: '2.5 hrs', price: '8,000', gradient: 'from-stone-800/50 to-amber-900/40' },
-  { name: 'Keratin Treatment', category: 'Hair', desc: 'Smoothing treatment for frizz-free, silky hair lasting months.', duration: '3 hrs', price: '12,000', gradient: 'from-neutral-800/50 to-stone-800/60' },
-  { name: 'Hair Spa & Scalp Therapy', category: 'Hair', desc: 'Deep conditioning with aromatherapy scalp massage.', duration: '1 hr', price: '2,800', gradient: 'from-rose-900/30 to-stone-900/50' },
-  { name: 'Luxury Facial', category: 'Skin', desc: 'Multi-step facial with premium serums and LED therapy.', duration: '1 hr', price: '3,500', gradient: 'from-amber-800/30 to-neutral-900/50' },
-  { name: 'Chemical Peel', category: 'Skin', desc: 'Professional-grade peel for radiant, renewed skin.', duration: '45 min', price: '4,500', gradient: 'from-stone-700/40 to-rose-900/40' },
-  { name: 'HydraFacial', category: 'Skin', desc: 'Deep cleanse, extract, and hydrate for an instant glow.', duration: '1 hr', price: '5,000', gradient: 'from-neutral-800/40 to-amber-800/30' },
-  { name: 'Gel Manicure', category: 'Nails', desc: 'Long-lasting gel polish with cuticle care and hand massage.', duration: '1 hr', price: '1,200', gradient: 'from-rose-800/30 to-stone-800/50' },
-  { name: 'Nail Art Design', category: 'Nails', desc: 'Custom hand-painted nail art by our in-house artist.', duration: '1.5 hrs', price: '2,000', gradient: 'from-amber-900/30 to-rose-900/40' },
-  { name: 'Bridal Makeup Package', category: 'Bridal', desc: 'Complete bridal look including trials, day-of makeup and hair.', duration: '4 hrs', price: '25,000', gradient: 'from-stone-800/40 to-amber-800/40' },
-  { name: 'Pre-Wedding Glow Package', category: 'Bridal', desc: 'Month-long program: facials, body polish, and hair treatments.', duration: 'Package', price: '35,000', gradient: 'from-amber-700/30 to-stone-900/50' },
-  { name: 'Swedish Massage', category: 'Wellness', desc: 'Full-body relaxation massage with aromatic essential oils.', duration: '1 hr', price: '3,000', gradient: 'from-neutral-700/40 to-stone-800/50' },
-  { name: 'Aromatherapy Session', category: 'Wellness', desc: 'Customized essential oil therapy for mind-body balance.', duration: '1.5 hrs', price: '3,500', gradient: 'from-rose-900/30 to-amber-900/40' },
-  { name: 'Luxury Pedicure', category: 'Nails', desc: 'Spa pedicure with exfoliation, mask, and polish.', duration: '1 hr', price: '1,500', gradient: 'from-stone-900/40 to-neutral-800/40' },
+  { name: 'Signature Haircut', category: 'Hair', desc: 'Precision cut tailored to your face shape and personal style.', duration: '45 min', price: '1,500', img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80' },
+  { name: 'Balayage Color', category: 'Hair', desc: 'Hand-painted highlights for a natural, sun-kissed finish.', duration: '2.5 hrs', price: '8,000', img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80' },
+  { name: 'Keratin Treatment', category: 'Hair', desc: 'Smoothing treatment for frizz-free, silky hair lasting months.', duration: '3 hrs', price: '12,000', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80' },
+  { name: 'Hair Spa & Scalp Therapy', category: 'Hair', desc: 'Deep conditioning with aromatherapy scalp massage.', duration: '1 hr', price: '2,800', img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80' },
+  { name: 'Luxury Facial', category: 'Skin', desc: 'Multi-step facial with premium serums and LED therapy.', duration: '1 hr', price: '3,500', img: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80' },
+  { name: 'Chemical Peel', category: 'Skin', desc: 'Professional-grade peel for radiant, renewed skin.', duration: '45 min', price: '4,500', img: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80' },
+  { name: 'HydraFacial', category: 'Skin', desc: 'Deep cleanse, extract, and hydrate for an instant glow.', duration: '1 hr', price: '5,000', img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80' },
+  { name: 'Gel Manicure', category: 'Nails', desc: 'Long-lasting gel polish with cuticle care and hand massage.', duration: '1 hr', price: '1,200', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80' },
+  { name: 'Nail Art Design', category: 'Nails', desc: 'Custom hand-painted nail art by our in-house artist.', duration: '1.5 hrs', price: '2,000', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80' },
+  { name: 'Bridal Makeup Package', category: 'Bridal', desc: 'Complete bridal look including trials, day-of makeup and hair.', duration: '4 hrs', price: '25,000', img: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80' },
+  { name: 'Pre-Wedding Glow Package', category: 'Bridal', desc: 'Month-long program: facials, body polish, and hair treatments.', duration: 'Package', price: '35,000', img: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80' },
+  { name: 'Swedish Massage', category: 'Wellness', desc: 'Full-body relaxation massage with aromatic essential oils.', duration: '1 hr', price: '3,000', img: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80' },
+  { name: 'Aromatherapy Session', category: 'Wellness', desc: 'Customized essential oil therapy for mind-body balance.', duration: '1.5 hrs', price: '3,500', img: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600&q=80' },
+  { name: 'Luxury Pedicure', category: 'Nails', desc: 'Spa pedicure with exfoliation, mask, and polish.', duration: '1 hr', price: '1,500', img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80' },
 ]
 
 interface ServicesPageProps {
@@ -98,8 +98,8 @@ export default function ServicesPage({ onNavigate }: ServicesPageProps) {
                 transition: `all 0.7s cubic-bezier(0.22, 1, 0.36, 1) ${i * 0.06}s`,
               }}
             >
-              <div className={`h-44 bg-gradient-to-br ${s.gradient} relative overflow-hidden`}>
-                <div className="absolute inset-0 group-hover:scale-110 transition-transform duration-700" />
+              <div className="h-44 relative overflow-hidden">
+                <img src={s.img} alt={s.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute top-3 right-3 bg-[hsl(30,8%,6%)]/70 backdrop-blur-md px-3 py-1.5">
                   <span className="text-[hsl(40,50%,55%)] text-[9px] uppercase tracking-[0.15em] font-sans">{s.category}</span>
                 </div>

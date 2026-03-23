@@ -30,12 +30,12 @@ const TESTIMONIALS = [
 ]
 
 const INSTA_TILES = [
-  { gradient: 'from-amber-900/60 via-stone-800/40 to-neutral-900/60', label: 'Balayage Art' },
-  { gradient: 'from-rose-900/50 via-stone-700/40 to-amber-900/50', label: 'Bridal Glam' },
-  { gradient: 'from-stone-800/60 via-amber-800/40 to-stone-900/60', label: 'Nail Art' },
-  { gradient: 'from-neutral-800/50 via-rose-900/40 to-stone-800/50', label: 'Skin Glow' },
-  { gradient: 'from-amber-800/50 via-neutral-800/40 to-rose-900/50', label: 'Studio Vibes' },
-  { gradient: 'from-stone-900/60 via-amber-900/40 to-neutral-800/60', label: 'Hair Goals' },
+  { img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80', label: 'Balayage Art' },
+  { img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80', label: 'Bridal Glam' },
+  { img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80', label: 'Nail Art' },
+  { img: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80', label: 'Skin Glow' },
+  { img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80', label: 'Studio Vibes' },
+  { img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80', label: 'Hair Goals' },
 ]
 
 const HERO_LINES = ['CRAFTING', 'CONFIDENCE', 'IN EVERY', 'STRAND']
@@ -483,13 +483,14 @@ export default function HomePage({ onNavigate }: HomePageProps) {
             {INSTA_TILES.map((tile, i) => (
               <div
                 key={i}
-                className={`aspect-square bg-gradient-to-br ${tile.gradient} border border-[hsl(30,6%,18%)] hover:border-[hsl(40,50%,55%)]/30 transition-all duration-700 cursor-pointer group relative overflow-hidden hover:scale-[1.02]`}
+                className="aspect-square border border-[hsl(30,6%,18%)] hover:border-[hsl(40,50%,55%)]/30 transition-all duration-700 cursor-pointer group relative overflow-hidden hover:scale-[1.02]"
                 style={{
                   opacity: visible.has('instagram') ? 1 : 0,
                   transform: visible.has('instagram') ? 'translateY(0) scale(1)' : 'translateY(30px) scale(0.95)',
                   transition: `all 0.7s cubic-bezier(0.22, 1, 0.36, 1) ${0.1 + i * 0.08}s`,
                 }}
               >
+                <img src={tile.img} alt={tile.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 bg-black/50 backdrop-blur-[2px]">
                   <p className="text-white text-xs uppercase tracking-[0.2em] font-sans" style={{ fontWeight: 300 }}>{tile.label}</p>
                 </div>

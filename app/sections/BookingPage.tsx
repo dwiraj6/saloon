@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import { Check, ChevronLeft, ChevronRight, User, CreditCard, Smartphone } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, CreditCard, Smartphone } from 'lucide-react'
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 
 const SERVICE_CATEGORIES: Record<string, string[]> = {
@@ -18,10 +18,10 @@ const SERVICE_CATEGORIES: Record<string, string[]> = {
 }
 
 const STYLISTS = [
-  { name: 'Meera', role: 'Senior Stylist', experience: '8 years', specialty: 'Hair Color & Bridal' },
-  { name: 'Anjali', role: 'Skin Specialist', experience: '6 years', specialty: 'Facials & Peels' },
-  { name: 'Karan', role: 'Creative Director', experience: '10 years', specialty: 'Precision Cuts & Styling' },
-  { name: 'Pooja', role: 'Nail Artist', experience: '5 years', specialty: 'Nail Art & Extensions' },
+  { name: 'Meera', role: 'Senior Stylist', experience: '8 years', specialty: 'Hair Color & Bridal', img: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=300&q=80' },
+  { name: 'Anjali', role: 'Skin Specialist', experience: '6 years', specialty: 'Facials & Peels', img: 'https://images.unsplash.com/photo-1559599101-f09722fb4948?w=300&q=80' },
+  { name: 'Karan', role: 'Creative Director', experience: '10 years', specialty: 'Precision Cuts & Styling', img: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=300&q=80' },
+  { name: 'Pooja', role: 'Nail Artist', experience: '5 years', specialty: 'Nail Art & Extensions', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=300&q=80' },
 ]
 
 const TIME_SLOTS = [
@@ -200,8 +200,8 @@ export default function BookingPage({ onNavigate, preSelectedService }: BookingP
                   style={{ transitionDelay: `${i * 0.08}s` }}
                 >
                   <CardContent className="p-7 space-y-3">
-                    <div className="w-16 h-16 bg-gradient-to-br from-[hsl(40,50%,55%)]/15 to-[hsl(30,5%,12%)] flex items-center justify-center border border-[hsl(40,50%,55%)]/15">
-                      <User className="w-6 h-6 text-[hsl(40,50%,55%)]" />
+                    <div className="w-16 h-16 overflow-hidden border border-[hsl(40,50%,55%)]/15">
+                      <img src={s.img} alt={s.name} className="w-full h-full object-cover" />
                     </div>
                     <h4 className="font-serif text-lg tracking-wide" style={{ fontWeight: 400 }}>{s.name}</h4>
                     <p className="text-[hsl(40,50%,55%)] text-[10px] uppercase tracking-[0.15em] font-sans">{s.role}</p>

@@ -42,24 +42,24 @@ function useScrollReveal() {
 const GALLERY_CATEGORIES = ['All', 'Hair', 'Makeup', 'Nails', 'Bridal', 'Before & After']
 
 const GALLERY_TILES = [
-  { category: 'Hair', gradient: 'from-amber-900/50 via-stone-800/30 to-neutral-900/50', label: 'Golden Balayage', h: 'tall' },
-  { category: 'Makeup', gradient: 'from-rose-900/40 via-stone-700/30 to-amber-900/40', label: 'Evening Glam', h: 'short' },
-  { category: 'Nails', gradient: 'from-stone-800/50 via-amber-800/30 to-stone-900/50', label: 'French Tips', h: 'short' },
-  { category: 'Bridal', gradient: 'from-neutral-800/40 via-rose-900/30 to-stone-800/40', label: 'Bridal Radiance', h: 'tall' },
-  { category: 'Hair', gradient: 'from-amber-800/40 via-neutral-800/30 to-rose-900/40', label: 'Layered Cut', h: 'short' },
-  { category: 'Before & After', gradient: 'from-stone-900/50 via-amber-900/30 to-neutral-800/50', label: 'Color Transform', h: 'tall' },
-  { category: 'Makeup', gradient: 'from-rose-800/40 via-amber-800/20 to-stone-900/40', label: 'Dewy Skin', h: 'short' },
-  { category: 'Nails', gradient: 'from-amber-700/30 via-stone-800/40 to-rose-800/30', label: 'Marble Art', h: 'tall' },
-  { category: 'Hair', gradient: 'from-neutral-700/40 via-amber-900/30 to-stone-800/40', label: 'Blowout Style', h: 'short' },
-  { category: 'Bridal', gradient: 'from-stone-800/40 via-rose-800/30 to-amber-800/30', label: 'Mehndi Look', h: 'short' },
-  { category: 'Before & After', gradient: 'from-amber-900/40 via-stone-700/30 to-neutral-800/40', label: 'Skin Revival', h: 'tall' },
-  { category: 'Makeup', gradient: 'from-rose-900/30 via-neutral-800/30 to-amber-800/30', label: 'Smokey Eye', h: 'short' },
-  { category: 'Nails', gradient: 'from-stone-700/40 via-amber-700/30 to-rose-800/30', label: 'Chrome Finish', h: 'short' },
-  { category: 'Hair', gradient: 'from-amber-800/30 via-rose-800/20 to-stone-800/40', label: 'Updo Elegance', h: 'tall' },
-  { category: 'Bridal', gradient: 'from-neutral-800/30 via-amber-800/30 to-rose-900/30', label: 'Reception Ready', h: 'short' },
-  { category: 'Before & After', gradient: 'from-stone-800/40 via-neutral-700/30 to-amber-900/30', label: 'Hair Recovery', h: 'short' },
-  { category: 'Makeup', gradient: 'from-rose-700/30 via-stone-800/30 to-amber-800/30', label: 'Natural Glow', h: 'tall' },
-  { category: 'Wellness', gradient: 'from-amber-900/30 via-rose-700/20 to-stone-800/30', label: 'Spa Moment', h: 'short' },
+  { category: 'Hair', img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80', label: 'Golden Balayage', h: 'tall' },
+  { category: 'Makeup', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80', label: 'Evening Glam', h: 'short' },
+  { category: 'Nails', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80', label: 'French Tips', h: 'short' },
+  { category: 'Bridal', img: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80', label: 'Bridal Radiance', h: 'tall' },
+  { category: 'Hair', img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80', label: 'Layered Cut', h: 'short' },
+  { category: 'Before & After', img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800&q=80', label: 'Color Transform', h: 'tall' },
+  { category: 'Makeup', img: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80', label: 'Dewy Skin', h: 'short' },
+  { category: 'Nails', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80', label: 'Marble Art', h: 'tall' },
+  { category: 'Hair', img: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=800&q=80', label: 'Blowout Style', h: 'short' },
+  { category: 'Bridal', img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800&q=80', label: 'Mehndi Look', h: 'short' },
+  { category: 'Before & After', img: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80', label: 'Skin Revival', h: 'tall' },
+  { category: 'Makeup', img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80', label: 'Smokey Eye', h: 'short' },
+  { category: 'Nails', img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800&q=80', label: 'Chrome Finish', h: 'short' },
+  { category: 'Hair', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80', label: 'Updo Elegance', h: 'tall' },
+  { category: 'Bridal', img: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=800&q=80', label: 'Reception Ready', h: 'short' },
+  { category: 'Before & After', img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80', label: 'Hair Recovery', h: 'short' },
+  { category: 'Makeup', img: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80', label: 'Natural Glow', h: 'tall' },
+  { category: 'Wellness', img: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80', label: 'Spa Moment', h: 'short' },
 ]
 
 // ==================== ABOUT DATA ====================
@@ -71,10 +71,10 @@ const STATS = [
 ]
 
 const TEAM = [
-  { name: 'Meera Kapoor', role: 'Founder & Lead Stylist', bio: 'With a decade of experience in luxury salons across Mumbai and London, Meera founded Noir & Bloom to bring world-class artistry to Bengaluru.', specialty: 'Hair Color & Bridal' },
-  { name: 'Anjali Rao', role: 'Skin Care Director', bio: 'Certified dermal therapist trained in Paris. Anjali curates every skincare protocol with clinical precision and artistic sensibility.', specialty: 'Advanced Facials' },
-  { name: 'Karan Mehta', role: 'Creative Director', bio: 'Award-winning stylist known for his editorial cuts. Karan brings fashion-forward vision to every consultation.', specialty: 'Precision Cuts' },
-  { name: 'Pooja Desai', role: 'Nail Art Specialist', bio: 'Pooja trained in Tokyo and brings Japanese nail artistry techniques. Her intricate designs are miniature works of art.', specialty: 'Nail Art' },
+  { name: 'Meera Kapoor', role: 'Founder & Lead Stylist', bio: 'With a decade of experience in luxury salons across Mumbai and London, Meera founded Noir & Bloom to bring world-class artistry to Bengaluru.', specialty: 'Hair Color & Bridal', img: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=400&q=80' },
+  { name: 'Anjali Rao', role: 'Skin Care Director', bio: 'Certified dermal therapist trained in Paris. Anjali curates every skincare protocol with clinical precision and artistic sensibility.', specialty: 'Advanced Facials', img: 'https://images.unsplash.com/photo-1559599101-f09722fb4948?w=400&q=80' },
+  { name: 'Karan Mehta', role: 'Creative Director', bio: 'Award-winning stylist known for his editorial cuts. Karan brings fashion-forward vision to every consultation.', specialty: 'Precision Cuts', img: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&q=80' },
+  { name: 'Pooja Desai', role: 'Nail Art Specialist', bio: 'Pooja trained in Tokyo and brings Japanese nail artistry techniques. Her intricate designs are miniature works of art.', specialty: 'Nail Art', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80' },
 ]
 
 const AWARDS_LIST = [
@@ -141,7 +141,7 @@ export function GalleryPage({ onNavigate }: GalleryPageProps) {
             <div
               key={`${activeFilter}-${i}`}
               onClick={() => setLightboxIdx(i)}
-              className={`bg-gradient-to-br ${tile.gradient} border border-[hsl(30,6%,16%)] hover:border-[hsl(40,50%,55%)]/25 transition-all duration-700 cursor-pointer group relative overflow-hidden break-inside-avoid ${tile.h === 'tall' ? 'h-72' : 'h-48'} hover:shadow-[0_20px_60px_-15px_hsl(40,50%,55%,0.08)]`}
+              className={`bg-[hsl(30,6%,10%)] border border-[hsl(30,6%,16%)] hover:border-[hsl(40,50%,55%)]/25 transition-all duration-700 cursor-pointer group relative overflow-hidden break-inside-avoid ${tile.h === 'tall' ? 'h-72' : 'h-48'} hover:shadow-[0_20px_60px_-15px_hsl(40,50%,55%,0.08)]`}
               style={{
                 opacity: gridVisible ? 1 : 0,
                 transform: gridVisible ? 'translateY(0) scale(1)' : 'translateY(30px) scale(0.95)',
@@ -149,6 +149,7 @@ export function GalleryPage({ onNavigate }: GalleryPageProps) {
                 transition: `all 0.7s cubic-bezier(0.22, 1, 0.36, 1) ${i * 0.05}s`,
               }}
             >
+              <img src={tile.img} alt={tile.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               {/* Inner zoom on hover */}
               <div className="absolute inset-0 group-hover:scale-110 transition-transform duration-700" />
               <div className="absolute inset-0 flex items-end p-5 opacity-0 group-hover:opacity-100 transition-all duration-500 bg-gradient-to-t from-black/70 via-black/20 to-transparent">
@@ -166,7 +167,9 @@ export function GalleryPage({ onNavigate }: GalleryPageProps) {
         <DialogContent className="bg-[hsl(30,6%,6%)] border-[hsl(30,6%,16%)] rounded-none max-w-3xl p-0">
           {lightboxIdx !== null && filtered[lightboxIdx] && (
             <div className="relative">
-              <div className={`w-full h-[60vh] bg-gradient-to-br ${filtered[lightboxIdx].gradient}`} />
+              <div className={`w-full h-[60vh] bg-[hsl(30,6%,8%)] relative overflow-hidden`}>
+                <img src={filtered[lightboxIdx].img} alt={filtered[lightboxIdx].label} className="w-full h-full object-cover" />
+              </div>
               <div className="absolute bottom-5 left-5">
                 <p className="text-white font-serif text-xl tracking-wide">{filtered[lightboxIdx].label}</p>
                 <p className="text-white/50 text-[10px] uppercase tracking-[0.15em] font-sans mt-1">{filtered[lightboxIdx].category}</p>
@@ -251,8 +254,8 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               <div key={i} {...sectionAnim('about-team', 0.1 + i * 0.1)}>
                 <Card className="bg-[hsl(30,6%,8%)] border-[hsl(30,6%,16%)] hover:border-[hsl(40,50%,55%)]/20 transition-all duration-700 rounded-none group hover:-translate-y-2 hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.5)]">
                   <CardContent className="p-7 space-y-4">
-                    <div className="w-full h-44 bg-gradient-to-br from-[hsl(40,50%,55%)]/12 to-[hsl(30,5%,10%)] mb-2 overflow-hidden relative">
-                      <div className="absolute inset-0 group-hover:scale-110 transition-transform duration-700" />
+                    <div className="w-full h-44 overflow-hidden relative mb-2">
+                      <img src={t.img} alt={t.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                     </div>
                     <h3 className="font-serif text-lg tracking-wide" style={{ fontWeight: 400 }}>{t.name}</h3>
                     <p className="text-[hsl(40,50%,55%)] text-[10px] uppercase tracking-[0.15em] font-sans">{t.role}</p>
